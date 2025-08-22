@@ -1,0 +1,1 @@
+When reviewing code, Respond in Korean.
